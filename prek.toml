@@ -27,7 +27,7 @@ hooks = [
 ]
 [[repos]]
 repo = "https://github.com/python-jsonschema/check-jsonschema"
-rev = "0.39.0"
+rev = "0.40.0"
 hooks = [
   { id = "check-github-actions" },
   { id = "check-github-issue-forms" },
@@ -36,7 +36,7 @@ hooks = [
 ]
 [[repos]]
 repo = "https://github.com/crate-ci/typos"
-rev = "v1.52.2"
+rev = "v1.53.0"
 hooks = [{ id = "typos" }]
 [[repos]]
 # Enforces `.editorconfig`; nothing else in this suite does.
@@ -100,5 +100,5 @@ hooks = [
 ]
 [[repos]]
 repo = "https://github.com/astral-sh/uv-pre-commit"
-rev = "0.13.10"
+rev = "0.13.12"
 hooks = [{ id = "uv-lock" }]
