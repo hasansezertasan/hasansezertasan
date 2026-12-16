@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Hasan Sezer Ta&#351;an&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 218, Total Commits  (last year) : 4328, Total PRs: 1920, Total PRs Merged: 1728, Merged PRs Percentage: 90.00, Total PRs Reviewed: 3427, Total Issues: 758, Total Discussions Started: 42, Total Discussions Answered: 17, Contributed to (last year): 67</desc>
+        <desc id="descId">Total Stars Earned: 218, Total Commits  (last year) : 4334, Total PRs: 1922, Total PRs Merged: 1730, Merged PRs Percentage: 90.01, Total PRs Reviewed: 3460, Total Issues: 759, Total Discussions Started: 42, Total Discussions Answered: 17, Contributed to (last year): 67</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 16.672059254807536;
+        stroke-dashoffset: 16.6720550073324;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >90.00 %</text>
+      >90.01 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="reviews"
-      >3.4k</text>
+      >3.5k</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
@@ -259,7 +259,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >758</text>
+      >759</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
