@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Hasan Sezer Ta&#351;an&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 222, Total Commits  (last year) : 4393, Total PRs: 1960, Total PRs Merged: 1765, Merged PRs Percentage: 90.05, Total PRs Reviewed: 3582, Total Issues: 771, Total Discussions Started: 42, Total Discussions Answered: 17, Contributed to (last year): 72</desc>
+        <desc id="descId">Total Stars Earned: 223, Total Commits  (last year) : 4405, Total PRs: 1964, Total PRs Merged: 1769, Merged PRs Percentage: 90.07, Total PRs Reviewed: 3633, Total Issues: 771, Total Discussions Started: 42, Total Discussions Answered: 17, Contributed to (last year): 72</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 16.426843240836497;
+        stroke-dashoffset: 16.365417963165733;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >222</text>
+      >223</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >90.05 %</text>
+      >90.07 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
